@@ -15,7 +15,7 @@
     "bcryptjs": "^3.0.2",
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "mongodb": "^6.15.0",
     "next": "15.3.0",
     "node-fetch": "^3.3.2",
